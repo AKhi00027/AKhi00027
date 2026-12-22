@@ -1,28 +1,19 @@
 ![Akhilesh Kumar Singh · Lead QA Engineer · Mobile automation, API testing and AI evaluation](assets/profile.svg)
 
-I’m a hands-on quality engineer based in **Bengaluru, India**. In 13+ years in QA, I’ve built mobile and API automation frameworks and investigated failures across Android and iOS. I’m now applying that experience to AI workflows, where a plausible reply can hide an incorrect action.
+**13+ years in quality engineering.** I build mobile automation at V2 Solutions. At Truecaller, I tested REST and gRPC APIs, microservices and SDKs.
 
-[Engineering walkthrough](PROJECTS.md) · [Automated checks](https://github.com/AKhi00027/AKhi00027/actions/workflows/checks.yml) · [LinkedIn](https://www.linkedin.com/in/akhilesh-singh-60578140/)
+I test how AI systems choose a source, route a request and act on a user’s approval.
 
-## Featured case study · A correct reply can hide a duplicate order
+## AI quality projects
 
-“20 nahi, 12 rolls kar do.” The buyer wants **12 rolls**. If the system saves both quantities, the kitchen sees **32**. The test reads the saved order, the reminder queue and the handoff record.
-
-[Review the 12 English and Hinglish cases](projects/chat-order-evals/RESULTS.md) · [Inspect the failing data](projects/chat-order-evals/baseline.json) · [Read the tests](projects/chat-order-evals/evaluate.test.mjs)
-
-## Engineering projects
-
-| Area | What the project demonstrates |
+| Project | What the tests caught |
 | --- | --- |
-| [Workflow evaluation](projects/chat-order-evals/) | Measure correctness and language agreement separately. Both replies can agree and still be wrong. |
-| [Mobile diagnostics](projects/appium-triage/) | Trace iOS build mismatches and Android timing failures to specific log lines. |
-| [Order tracker](projects/bakery-orders/) | Make retries safe with one record per buyer and delivery date. |
-| [Workflow test kit](projects/workflow-test-kit/) | Keep missing evidence separate from a passing or failing assertion. |
-| [QuoteWise](projects/quotewise/) | Reconcile a ₹9,050 revision and detect a zero-cost change in drawer hardware. |
+| [EvalPilot](https://github.com/AKhi00027/evalpilot) · Python | Accuracy rose from 9/12 to 11/12. A [missed human handoff](https://github.com/AKhi00027/evalpilot/blob/main/RESULTS.md) still blocked the release. |
+| [RAG Eval Lab](https://github.com/AKhi00027/rag-eval-lab) · Python | Search found the refund policy. The answer promised [five days instead of seven](https://github.com/AKhi00027/rag-eval-lab/blob/main/RESULTS.md). |
+| [Agent Contracts](https://github.com/AKhi00027/agent-contracts) · Node.js | The checker caught [8 injected faults](https://github.com/AKhi00027/agent-contracts/blob/main/RESULTS.md), including a duplicate booking after a timeout. |
 
-## Automation background
+These independent projects use synthetic data. [Walk through the three failures](LEARN.md)
 
-- **Mobile** · Appium, WebdriverIO, TypeScript, Android, iOS and Cucumber.
-- **Web and APIs** · [Selenium mobile web suite](https://github.com/AKhi00027/aqa-assignment-java/tree/main/ui-automation), [REST Assured API suite](https://github.com/AKhi00027/aqa-assignment-java/tree/main/api-automation) and [calculator defect report](https://github.com/AKhi00027/calculator/blob/main/automation/docs/BUG_REPORT.md).
+## Test automation
 
-These independent projects use synthetic data. The order replay uses scripted messages, with no live messaging service or language model required.
+[Appium diagnostics](projects/appium-triage/) · [Java API tests](https://github.com/AKhi00027/aqa-assignment-java/tree/main/api-automation) · [English and Hinglish order tests](projects/chat-order-evals/) · [More projects](PROJECTS.md)

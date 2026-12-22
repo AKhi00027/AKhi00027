@@ -15,6 +15,8 @@ These personal demos were developed with AI assistance using fictional records a
 
 ## 1. Order workflow evaluation
 
+![Revising an order from 20 rolls to 12 should leave 12, not 32.](assets/order-trace.svg)
+
 A message such as “20 nahi, 12 rolls kar do” has two numbers. The expected result is one active order for 12 rolls. A reply can sound correct even when the recorded action is wrong.
 
 ```mermaid
