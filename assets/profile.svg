@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="218" viewBox="0 0 1120 218" role="img" aria-labelledby="title desc">
+  <title id="title">Akhilesh Kumar Singh · Lead QA Engineer</title>
+  <desc id="desc">Mobile, API and AI test automation. Three independent checks converge on a release decision.</desc>
+  <defs>
+    <linearGradient id="panel"><stop stop-color="#0B1829"/><stop offset="1" stop-color="#143447"/></linearGradient>
+    <pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.4" fill="#97CCF1" opacity=".24"/></pattern>
+  </defs>
+  <rect width="1120" height="218" rx="20" fill="url(#panel)"/>
+  <rect x="682" y="10" width="416" height="198" rx="10" fill="url(#grid)"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="43" y="56" fill="#72E0C1" font-size="18" font-weight="bold" letter-spacing="3.6">LEAD QA ENGINEER</text>
+    <text x="40" y="121" fill="#FAFCFF" font-size="54" font-weight="bold" letter-spacing="-1.7">Akhilesh Kumar Singh</text>
+    <text x="43" y="168" font-size="25" fill="#C6D8EA">Mobile automation  ·  API testing  ·  AI evaluation</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M740 52 H808 C861 52 841 109 898 109" stroke="#8FC2FF"/>
+    <path d="M740 166 H808 C861 166 841 109 898 109" stroke="#BBAAFE"/>
+    <path d="M740 109 H982" stroke="#64DBC2"/>
+    <g fill="#112C3F">
+      <circle cx="740" cy="52" r="11" stroke="#8FC2FF"/>
+      <circle cx="740" cy="109" r="11" stroke="#64DBC2"/>
+      <circle cx="740" cy="166" r="11" stroke="#BBAAFE"/>
+      <rect x="878" y="89" width="40" height="40" rx="10" stroke="#E4F2FF"/>
+      <circle cx="1007" cy="109" r="41" fill="#0D2F37" stroke="#64DBC2"/>
+    </g>
+    <path d="m990 109 12 12 23-26" stroke="#64DBC2" stroke-width="6"/>
+  </g>
+</svg>

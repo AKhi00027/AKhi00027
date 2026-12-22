@@ -1,42 +1,28 @@
-# Akhilesh Kumar Singh
+![Akhilesh Kumar Singh · Lead QA Engineer · Mobile automation, API testing and AI evaluation](assets/profile.svg)
 
-**Lead QA Engineer · Bengaluru, India**  
-Mobile automation, API testing and evaluation of AI-assisted workflows
+I’m a hands-on quality engineer based in **Bengaluru, India**. In 13+ years in QA, I’ve built mobile and API automation frameworks and investigated failures across Android and iOS. I’m now applying that experience to AI workflows, where a plausible reply can hide an incorrect action.
 
-I have 13+ years in software quality. I build automation frameworks, investigate failures across Android and iOS, and help teams decide whether a release is ready. My current focus is checking what a conversational system actually changes after it replies.
+[Engineering walkthrough](PROJECTS.md) · [Automated checks](https://github.com/AKhi00027/AKhi00027/actions/workflows/checks.yml) · [LinkedIn](https://www.linkedin.com/in/akhilesh-singh-60578140/)
 
-## Featured project · Did the order really change?
+## Featured case study · A correct reply can hide a duplicate order
 
-![A buyer revises an order from 20 rolls to 12. Appending a second row produces 32 rolls. Updating the original row leaves 12.](assets/order-trace.svg)
+“20 nahi, 12 rolls kar do.” The buyer wants **12 rolls**. If the system saves both quantities, the kitchen sees **32**. The test reads the saved order, the reminder queue and the handoff record.
 
-A chatbot could acknowledge the change while the kitchen still sees two orders. This [English and Hinglish evaluation](projects/chat-order-evals/) checks the order record, reminder and staff handoff for each conversation.
+[Review the 12 English and Hinglish cases](projects/chat-order-evals/RESULTS.md) · [Inspect the failing data](projects/chat-order-evals/baseline.json) · [Read the tests](projects/chat-order-evals/evaluate.test.mjs)
 
-The synthetic baseline contains two deliberate faults. The corrected local replay matches **12 of 12 expected records**, up from 10. A separate test shows how both languages can agree on the same wrong answer. The demo runs offline with scripted messages.
+## Engineering projects
 
-[Read the results](projects/chat-order-evals/RESULTS.md) · [Inspect the test cases](projects/chat-order-evals/cases.json) · [Walk through the design](PROJECTS.md)
-
-## Five working examples
-
-| Project | What to look for |
+| Area | What the project demonstrates |
 | --- | --- |
-| [Order workflow evaluation](projects/chat-order-evals/) | Catch a duplicate order and a reminder queued for someone who declined. Compare individual cases across runs. |
-| [Appium log triage](projects/appium-triage/) | Trace iOS build mismatches and Android timing failures to specific log lines. |
-| [Flour & Fold](projects/bakery-orders/) | Try editing an order twice in a small browser app. Verify the production total and CSV. |
-| [QuoteWise](projects/quotewise/) | Explain a ₹9,050 revision and catch a change in drawer hardware even when the price stays flat. |
-| [Workflow test kit](projects/workflow-test-kit/) | Distinguish a failed assertion from missing evidence in a reusable command-line checker. |
+| [Workflow evaluation](projects/chat-order-evals/) | Measure correctness and language agreement separately. Both replies can agree and still be wrong. |
+| [Mobile diagnostics](projects/appium-triage/) | Trace iOS build mismatches and Android timing failures to specific log lines. |
+| [Order tracker](projects/bakery-orders/) | Make retries safe with one record per buyer and delivery date. |
+| [Workflow test kit](projects/workflow-test-kit/) | Keep missing evidence separate from a passing or failing assertion. |
+| [QuoteWise](projects/quotewise/) | Reconcile a ₹9,050 revision and detect a zero-cost change in drawer hardware. |
 
-## Run locally
+## Automation background
 
-With Node.js 22 or later, run these commands from the repository root. No dependencies or credentials are required.
+- **Mobile** · Appium, WebdriverIO, TypeScript, Android, iOS and Cucumber.
+- **Web and APIs** · [Selenium mobile web suite](https://github.com/AKhi00027/aqa-assignment-java/tree/main/ui-automation), [REST Assured API suite](https://github.com/AKhi00027/aqa-assignment-java/tree/main/api-automation) and [calculator defect report](https://github.com/AKhi00027/calculator/blob/main/automation/docs/BUG_REPORT.md).
 
-```sh
-node --test
-node projects/chat-order-evals/evaluate.mjs
-```
-
-## More of my work
-
-- [Mobile web automation](https://github.com/AKhi00027/aqa-assignment-java/tree/main/ui-automation) and [API automation](https://github.com/AKhi00027/aqa-assignment-java/tree/main/api-automation) with Java, Selenium, REST Assured and TestNG.
-- [Scientific calculator defect report](https://github.com/AKhi00027/calculator/blob/main/automation/docs/BUG_REPORT.md) with reproducible failures from a browser test suite.
-
-**Tools I work with** · TypeScript, Java, WebdriverIO, Appium, Playwright, Selenium, Cucumber, TestNG and CI pipelines.
+These independent projects use synthetic data. The order replay uses scripted messages, with no live messaging service or language model required.
