@@ -1,0 +1,150 @@
+:root {
+  --ink: #243c33;
+  --green: #19483e;
+  --muted: #586962;
+  --line: #e3e4da;
+  --paper: #fffefa;
+  --accent: #fbd899;
+  --serif: Georgia, "Times New Roman", serif;
+  color: var(--ink);
+  background: #f7f6ef;
+  font: 15px/1.45 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+* { box-sizing: border-box }
+body, h1, h2, p, dl, dd { margin: 0 }
+.wrap { width: min(1090px, 92%); margin: auto }
+header { background: var(--paper); border-bottom: 1px solid var(--line) }
+.bar, .row, .tools, .brand, .page-title, .day, .tally, dl, button, .stepper {
+  display: flex; align-items: center; gap: 12px;
+}
+.bar, .row, .page-title { justify-content: space-between }
+.bar { padding: 17px 0 }
+.brand { font: bold 24px var(--serif); letter-spacing: -.7px }
+.tools { gap: 20px }
+.demo { font-size: 13px; color: var(--muted) }
+.demo::before, .badge::before {
+  content: ""; display: inline-block; width: 7px; height: 7px;
+  border-radius: 50%; background: currentColor; margin-right: 7px; vertical-align: 2px;
+}
+.demo::before { background: #5b8e66 }
+button, select, input {
+  appearance: auto; font: inherit; color: inherit; background: white;
+  border: 1px solid #c7cec4; border-radius: 9px; padding: 9px 12px;
+  min-height: 42px; min-width: 0;
+}
+button, select, summary { cursor: pointer }
+button {
+  font-weight: 650; font-size: 14px; justify-content: center; gap: 7px;
+  color: var(--green);
+}
+button svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round }
+button.plain { background: transparent; border: 0; padding: 6px; min-height: 36px }
+button:hover, .plain:hover { background-color: #eef2e8 }
+button.primary { background: var(--green); color: white; border-color: transparent }
+button.primary:hover { background: #0d332a }
+button:disabled { opacity: .55; cursor: default; background: #f5f4ef }
+:focus-visible { outline: 3px solid #aa4b1a; outline-offset: 3px }
+.page-title { margin: 30px 0 22px }
+h1, h2 { font-family: var(--serif); letter-spacing: -.6px }
+h1 { font-size: clamp(35px, 4.3vw, 46px); line-height: 1.08; letter-spacing: -1.6px }
+h2 { font-size: 25px; line-height: 1.2 }
+label { font-size: 14px; font-weight: 650 }
+.day { color: var(--muted) }
+.day input { color: var(--green); font-weight: 600 }
+.tally {
+  padding: 24px 36px; background: var(--green); color: #fffdf7;
+  border-radius: 20px; position: relative; overflow: hidden; gap: 0;
+}
+.total { min-width: 24%; padding-right: 32px }
+.total h2 { text-transform: uppercase; font: bold 13px system-ui, sans-serif; letter-spacing: 1.7px; color: var(--accent) }
+.total p { font: 31px var(--serif); white-space: nowrap }
+.total strong { font: 62px/1.05 var(--serif); letter-spacing: -2px }
+dl { width: 48%; justify-content: space-around; border-left: 1px solid #527165; padding-left: 20px }
+dl > div { display: flex; flex-direction: column-reverse; align-items: center }
+dd { font: 38px var(--serif); color: var(--accent) }
+dt { color: #f1f5ee; font-size: 14px }
+.bread { height: 98%; max-width: 26%; position: absolute; inset: 1% 1.5% auto auto }
+.panels { display: grid; grid-template-columns: 1.8fr 1fr; gap: 22px; margin: 22px 0 16px; align-items: start }
+.panel, dialog {
+  border: 1px solid var(--line); border-radius: 18px; background: var(--paper);
+  box-shadow: 0 3px 5px #243c3304;
+}
+.row { padding: 19px 24px }
+.row button { min-height: 38px; font-size: 13px }
+table { width: 100%; border-collapse: collapse; font-size: 15px }
+td, th { padding: 9px; border-bottom: 1px solid var(--line); text-align: left }
+th { font-weight: 650 }
+td:first-child, th:first-child { padding-left: 24px }
+td:last-child { padding-right: 20px; text-align: right }
+td:nth-child(3), th:nth-child(3) { text-align: right; font-weight: 650 }
+thead { background: #f5f5ef; color: var(--muted); font-size: 12px; letter-spacing: .8px; text-transform: uppercase }
+.selected { background: #fdf4e4; box-shadow: inset 4px 0 #c4853d }
+.badge { display: inline-block; border-radius: 20px; padding: 4px 10px; font-size: 12px; font-weight: 650 }
+.confirmed { background: #e0f1e4; color: #245e43 }
+.awaiting { background: #fce9c4; color: #7b470b }
+.declined { background: #eeeae7; color: #664f49 }
+details { padding: 17px 24px; font-size: 14px }
+summary { font-weight: 650; width: fit-content }
+details p { margin-top: 7px; color: var(--muted) }
+#reminder-list { font-weight: bold; color: var(--green) }
+.editor { padding: 24px }
+.editor label { display: block; margin: 18px 0 6px }
+select, .editor form > button { width: 100%; min-height: 44px }
+.stepper { gap: 8px }
+.stepper button { font-size: 22px; width: 48px; height: 46px; font-weight: 450 }
+.stepper input { flex: 1; text-align: center; font-weight: 650; font-size: 18px; height: 46px; appearance: textfield }
+.stepper input::-webkit-inner-spin-button { appearance: none }
+#help, footer { font-size: 13px; color: var(--muted) }
+#help { margin: 8px 0 18px }
+#decline { margin-top: 9px }
+#feedback { margin-top: 14px; font-size: 14px; color: var(--green) }
+#feedback:empty { margin: 0 }
+footer { padding-bottom: 22px; text-align: center }
+dialog { color: inherit; max-width: min(400px, 90vw); padding: 26px }
+dialog p { margin: 12px 0 22px }
+dialog .tools { justify-content: flex-end; gap: 10px }
+dialog::backdrop { background: #11241fb3 }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+@media (max-width: 900px) {
+  .panels { grid-template-columns: 1.5fr 1fr; gap: 14px }
+  .editor { padding: 20px }
+  .bread { display: none }
+  .total { min-width: 33% }
+  dl { flex: 1 }
+}
+@media (max-width: 760px) {
+  .panels { grid-template-columns: 1fr; margin-top: 14px }
+  .bar { padding: 12px 0 }
+  .brand { font-size: 21px; gap: 8px }
+  .brand svg { width: 35px; height: 35px }
+  .page-title { margin: 22px 0 16px; flex-wrap: wrap }
+  .row { padding: 14px 16px }
+  .tally { padding: 20px }
+  .total strong { font-size: 46px }
+  .total p { font-size: 24px }
+  dt { font-size: 13px }
+  dd { font-size: 30px }
+  td, th { padding: 6px }
+  td:last-child { padding-right: 10px }
+  th:first-child { padding-left: 15px }
+  table { font-size: 14px }
+  details { padding: 15px }
+}
+@media (max-width: 530px) {
+  .demo { display: none }
+  .tools { gap: 0 }
+  .day { width: 100%; justify-content: space-between }
+  .tally { flex-wrap: wrap; padding: 17px 20px }
+  .bread { display: block; height: 76px; max-width: 40%; top: 9px; right: 4% }
+  dl { flex: 0 0 100%; border: none; border-top: 1px solid #527165; padding: 8px 0 0; margin-top: 12px; justify-content: space-between }
+  h2 { font-size: 22px }
+  th:first-child { padding-left: 12px }
+  td:last-child { padding-right: 6px }
+  td, th { padding: 6px 3px }
+  .badge { padding: 4px 7px; font-size: 12px }
+  .badge::before { display: none }
+  .row button, thead { font-size: 12px }
+  .row { gap: 5px; padding: 14px 12px }
+  select, input { font-size: 16px }
+}

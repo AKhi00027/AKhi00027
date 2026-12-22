@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; form-action 'none'; base-uri 'none'">
+  <title>Daily orders • Flour &amp; Fold</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="orders.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand">
+      <svg aria-hidden="true" width="42" height="42" viewBox="0 0 42 42" fill="none">
+        <rect width="42" height="42" rx="13" fill="#19483e"/>
+        <g stroke="#ffe3aa" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2">
+          <path d="M9 28Q5 14 21 13Q37 14 33 28Q22 32 9 28Z"/>
+          <path d="M13 15q4 2 4 6m2-8q4 2 4 7m2-6q4 2 4 7"/>
+        </g>
+      </svg>
+      Flour &amp; Fold
+    </div>
+    <div class="tools">
+      <span class="demo">Offline demo</span>
+      <button type="button" id="reset" class="plain">
+        <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8.4 8.4 0 1 1 1 7"/></svg>Reset demo
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <noscript>Enable JavaScript in your local browser to use this demo.</noscript>
+  <div class="page-title">
+    <h1>Daily orders</h1>
+    <div class="day">
+      <label for="date">Delivery date</label>
+      <input type="date" id="date" min="1000-01-01" max="9999-12-31" required>
+    </div>
+  </div>
+  <section class="tally" aria-label="Production totals for the selected date">
+    <div class="total">
+      <h2>To bake</h2>
+      <p><strong id="total">0</strong> <span id="unit">rolls</span></p>
+    </div>
+    <dl>
+      <div><dt>Confirmed</dt><dd id="confirmed">0</dd></div>
+      <div><dt>Awaiting</dt><dd id="awaiting">0</dd></div>
+      <div><dt>Declined</dt><dd id="declined">0</dd></div>
+    </dl>
+    <svg class="bread" aria-hidden="true" viewBox="0 0 260 140" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="rotate(-9 125 65)">
+        <ellipse cx="133" cy="114" rx="95" ry="11" fill="#10372f"/>
+        <g stroke="#4f311d" fill="#e9a051">
+          <path d="M84 68C72 57 79 27 110 18C140 8 175 20 182 41Q194 72 164 78Q115 88 84 68Z"/>
+          <path d="M78 53C76 27 112 13 131 15Q164 16 178 34Q147 75 78 53Z" stroke="none" fill="#ffd593"/>
+          <path d="M102 27q15-4 21 13m-3-18q18-2 22 16m-1-16q15 2 18 15" stroke="#a25929" stroke-width="5"/>
+          <path d="M33 88C33 66 55 48 83 47C111 45 132 59 142 79Q151 106 125 112C78 123 27 116 33 88Z"/>
+          <path d="M35 88Q38 56 77 49Q117 44 137 78Q85 108 35 88Z" fill="#ffd899" stroke="none"/>
+          <path d="M55 63q16-5 23 14m-3-22q17-3 25 18m-2-15q14 1 20 13" stroke="#a25929" stroke-width="5"/>
+          <path d="M122 91C123 69 144 51 172 50C205 48 229 67 231 92Q234 117 200 121C154 125 117 116 122 91Z"/>
+          <path d="M124 91Q129 57 168 52Q213 49 227 86Q192 117 124 91Z" stroke="none" fill="#ffe2aa"/>
+          <path d="M145 67q18-6 22 17m0-25q18-2 21 20m0-16q16 1 20 15" stroke="#a25929" stroke-width="5"/>
+          <path d="M48 100l2 1m7 4h3m46-6h3m28 3l2 1m69 4 3-1m-12 6h2m18-13 3-1" stroke="#a25929"/>
+        </g>
+      </g>
+      <path d="M33 26v15m-7-7h14m184-11v17m-8-9h16M53 17v8m-4-4h8" stroke="#ffdc9b"/>
+    </svg>
+  </section>
+
+  <div class="panels">
+    <section class="panel list" aria-labelledby="list-title">
+      <div class="row">
+        <h2 id="list-title">Order sheet</h2>
+        <button id="export" type="button" class="outline">
+          <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Export CSV
+        </button>
+      </div>
+      <table aria-labelledby="list-title">
+        <thead><tr><th scope="col">Buyer</th><th scope="col">Status</th><th scope="col">Rolls</th><th scope="col"><span class="sr">Action</span></th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <details>
+        <summary id="reminder-label">Reminder list</summary>
+        <p id="reminder-list"></p>
+        <p>Only buyers who haven’t replied appear here. This demo sends no messages.</p>
+      </details>
+    </section>
+    <section class="panel editor" aria-labelledby="edit-title">
+      <h2 id="edit-title">Update order</h2>
+      <form id="order" autocomplete="off">
+        <label for="buyer">Buyer</label>
+        <select id="buyer"></select>
+        <label for="rolls">Number of rolls</label>
+        <div class="stepper">
+          <button id="minus" type="button" aria-label="Remove one roll">−</button>
+          <input id="rolls" type="number" min="1" step="1" required inputmode="numeric" aria-describedby="help">
+          <button id="plus" type="button" aria-label="Add one roll">+</button>
+        </div>
+        <p id="help">Saving replaces this buyer’s quantity for the selected date.</p>
+        <button type="submit" class="primary">Save order</button>
+        <button type="button" class="outline" id="decline">Decline order</button>
+      </form>
+      <p id="feedback" role="status" aria-atomic="true"></p>
+    </section>
+  </div>
+  <footer>Fictional buyers only. Changes stay in this tab until you refresh or reset.</footer>
+</main>
+
+<dialog id="reset-dialog" aria-labelledby="reset-title">
+  <form method="dialog">
+    <h2 id="reset-title">Reset the demo?</h2>
+    <p>This clears changes for every delivery date and restores the sample orders.</p>
+    <div class="tools">
+      <button value="cancel" class="outline" autofocus>Cancel</button>
+      <button value="reset" class="primary">Reset demo</button>
+    </div>
+  </form>
+</dialog>
+</body>
+</html>

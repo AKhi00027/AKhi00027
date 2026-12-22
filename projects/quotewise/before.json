@@ -1,0 +1,11 @@
+{
+  "currency": "INR",
+  "subtotal": "107450.00",
+  "items": [
+    {"id":"W01", "page":1, "name":"Wardrobe",            "spec":"Oak laminate",    "unit":"sq ft", "quantity":"54",   "rate":"1250"},
+    {"id":"K01", "page":1, "name":"Kitchen base unit",   "spec":"White laminate",  "unit":"ft",    "quantity":"12.5", "rate":"2100"},
+    {"id":"K02", "page":1, "name":"Drawer channels",     "spec":"Soft close",      "unit":"pair",  "quantity":"6",    "rate":"850"},
+    {"id":"E01", "page":2, "name":"Entry wall panels",   "spec":"Ash veneer",      "unit":"sq ft", "quantity":"8",    "rate":"675"},
+    {"id":"D01", "page":2, "name":"Dining shelf",        "spec":"Walnut finish",   "unit":"piece", "quantity":"1",    "rate":"3200"}
+  ]
+}

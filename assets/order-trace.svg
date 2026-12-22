@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 180" role="img" aria-labelledby="title desc">
+  <title id="title">One order update, two possible outcomes</title>
+  <desc id="desc">The customer changes 20 rolls to 12. If the old row stays, the bakery counts 32. Replacing the row leaves 12.</desc>
+  <rect width="960" height="180" rx="18" fill="#102832"/>
+  <g font-family="system-ui, sans-serif">
+    <g font-size="14" font-weight="700" letter-spacing="1.6">
+      <text x="32" y="40" fill="#B1CFDE">CUSTOMER REQUEST</text>
+      <text x="440" y="40" fill="#FFBD97">DUPLICATE ROW</text>
+      <text x="726" y="40" fill="#7FE3C1">REVISED ROW</text>
+    </g>
+    <g fill="#F6FAFC" font-size="25" font-weight="600">
+      <text x="32" y="83">“20 nahi, 12 rolls kar do.”</text>
+      <text x="440" y="83">20 + 12 = 32</text>
+      <text x="726" y="83">12 rolls</text>
+    </g>
+    <g font-size="17">
+      <text x="32" y="137" fill="#CBE0E8">Change the existing order to 12.</text>
+      <text x="440" y="137" fill="#FFBD97">20 extra rolls to bake</text>
+      <text x="726" y="137" fill="#7FE3C1">One active order</text>
+    </g>
+  </g>
+  <path d="M391 32v116m286-116v116" stroke="#43606C"/>
+</svg>

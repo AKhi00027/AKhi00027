@@ -1,0 +1,5 @@
+[UiAutomator2] New session on an Android emulator
+[step] Open the checkout page
+[webdriver] stale element reference: the element is no longer attached to the DOM
+[step] Wait for the checkout button
+[webdriver] Error: element ("~checkout") still not displayed after 10000ms

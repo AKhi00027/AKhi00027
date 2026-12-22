@@ -1,0 +1,14 @@
+[
+  {"id": "01-EN", "actual": {"quantities": [20], "reminders": 0, "handoffs": 0}},
+  {"id": "01-HI", "actual": {"quantities": [20], "reminders": 0, "handoffs": 0}},
+  {"id": "02-EN", "actual": {"quantities": [12], "reminders": 0, "handoffs": 0}},
+  {"id": "02-HI", "actual": {"quantities": [20, 12], "reminders": 0, "handoffs": 0}},
+  {"id": "03-EN", "actual": {"quantities": [], "reminders": 1, "handoffs": 0}},
+  {"id": "03-HI", "actual": {"quantities": [], "reminders": 0, "handoffs": 0}},
+  {"id": "04-EN", "actual": {"quantities": [20], "reminders": 0, "handoffs": 0}},
+  {"id": "04-HI", "actual": {"quantities": [20], "reminders": 0, "handoffs": 0}},
+  {"id": "05-EN", "actual": {"quantities": [], "reminders": 0, "handoffs": 1}},
+  {"id": "05-HI", "actual": {"quantities": [], "reminders": 0, "handoffs": 1}},
+  {"id": "06-EN", "actual": {"quantities": [], "reminders": 1, "handoffs": 0}},
+  {"id": "06-HI", "actual": {"quantities": [], "reminders": 1, "handoffs": 0}}
+]

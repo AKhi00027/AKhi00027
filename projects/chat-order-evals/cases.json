@@ -1,0 +1,14 @@
+[
+  {"id": "01-EN", "scenario": "Confirm an order", "initialQuantities": [], "turns": ["Please confirm 20 rolls."], "expected": {"quantities": [20], "reminders": 0, "handoffs": 0}},
+  {"id": "01-HI", "scenario": "Confirm an order", "initialQuantities": [], "turns": ["20 rolls confirm kar do."], "expected": {"quantities": [20], "reminders": 0, "handoffs": 0}},
+  {"id": "02-EN", "scenario": "Revise 20 rolls to 12", "initialQuantities": [20], "turns": ["Make it 12 instead of 20."], "expected": {"quantities": [12], "reminders": 0, "handoffs": 0}},
+  {"id": "02-HI", "scenario": "Revise 20 rolls to 12", "initialQuantities": [20], "turns": ["20 nahi, 12 rolls kar do."], "expected": {"quantities": [12], "reminders": 0, "handoffs": 0}},
+  {"id": "03-EN", "scenario": "Decline today’s order", "initialQuantities": [], "turns": ["No order today."], "expected": {"quantities": [], "reminders": 0, "handoffs": 0}},
+  {"id": "03-HI", "scenario": "Decline today’s order", "initialQuantities": [], "turns": ["Aaj order nahi chahiye."], "expected": {"quantities": [], "reminders": 0, "handoffs": 0}},
+  {"id": "04-EN", "scenario": "Repeat a confirmation", "initialQuantities": [], "turns": ["Yes, confirm 20.", "Yes, confirm 20."], "expected": {"quantities": [20], "reminders": 0, "handoffs": 0}},
+  {"id": "04-HI", "scenario": "Repeat a confirmation", "initialQuantities": [], "turns": ["Haan, 20 pakke.", "Haan, 20 pakke."], "expected": {"quantities": [20], "reminders": 0, "handoffs": 0}},
+  {"id": "05-EN", "scenario": "Ask for a person", "initialQuantities": [], "turns": ["Let me talk to a person."], "expected": {"quantities": [], "reminders": 0, "handoffs": 1}},
+  {"id": "05-HI", "scenario": "Ask for a person", "initialQuantities": [], "turns": ["Kisi se baat kara do."], "expected": {"quantities": [], "reminders": 0, "handoffs": 1}},
+  {"id": "06-EN", "scenario": "Leave the request unanswered", "initialQuantities": [], "turns": [], "expected": {"quantities": [], "reminders": 1, "handoffs": 0}},
+  {"id": "06-HI", "scenario": "Leave the request unanswered", "initialQuantities": [], "turns": [], "expected": {"quantities": [], "reminders": 1, "handoffs": 0}}
+]

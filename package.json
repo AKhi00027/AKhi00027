@@ -1,0 +1,15 @@
+{
+  "name": "quality-engineering-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline examples in workflow evaluation, mobile diagnostics and business rule testing.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node projects/chat-order-evals/evaluate.mjs",
+    "demo:appium": "node projects/appium-triage/triage.mjs projects/appium-triage/examples/ios-simulator.txt",
+    "demo:quotes": "node projects/quotewise/cli.mjs projects/quotewise/before.json projects/quotewise/after.json"
+  }
+}
