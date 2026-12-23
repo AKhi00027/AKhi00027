@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="236" viewBox="0 0 600 236" role="img" aria-labelledby="title desc">
+  <title id="title">Checkout Reliability</title>
+  <desc id="desc">One purchase in the broken retry test. The receipt reads 1,249 rupees but the ledger records twice that.</desc>
+  <rect width="600" height="236" rx="18" fill="#E9F0FF"/>
+  <g font-family="Arial,Helvetica,DejaVu Sans,sans-serif">
+    <text x="30" y="39" fill="#3555A1" font-size="17" letter-spacing="2.1" font-weight="bold">TYPESCRIPT   /   PLAYWRIGHT</text>
+    <text x="29" y="86" fill="#102B3D" font-size="36" letter-spacing="-1" font-weight="bold">Checkout Reliability</text>
+    <path d="M535 63l26-26m-25 0h25v25" fill="none" stroke="#3555A1" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="30" y="139" font-size="21" fill="#234256">One order</text>
+    <rect x="211" y="121" width="236" height="20" rx="6" fill="#4969BF" opacity=".14"/>
+    <rect x="211" y="121" width="118" height="20" rx="6" fill="#4969BF"/>
+    <text x="570" y="140" text-anchor="end" font-size="24" font-weight="bold" fill="#102B3D">₹1,249</text>
+    <text x="30" y="195" font-size="21" fill="#234256">Faulty retry</text>
+    <rect x="211" y="177" width="236" height="20" rx="6" fill="#4969BF" opacity=".14"/>
+    <rect x="211" y="177" width="236" height="20" rx="6" fill="#4969BF"/>
+    <text x="570" y="196" text-anchor="end" font-size="24" font-weight="bold" fill="#102B3D">₹2,498</text>
+  </g>
+</svg>
